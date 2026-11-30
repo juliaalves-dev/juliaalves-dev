@@ -1,13 +1,13 @@
 
+
 <div align="center">
 
-# JÚLIA ALVES
+  <img src="./logo.png" alt="Júlia Alves — Software Development" width="100%">
 
-**S O F T W A R E · D E V E L O P M E N T**
-
-Desenvolvimento de Sistemas | Automação | Tecnologia
+  <p>Desenvolvimento de Sistemas | Automação | Tecnologia</p>
 
 </div>
+
 
 ---
 
