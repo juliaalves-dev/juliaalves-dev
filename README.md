@@ -1,65 +1,142 @@
+
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Júlia Alves — Desenvolvimento de Sistemas, Automação e Integrações" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1800&color=B08B60&center=true&vCenter=true&width=520&lines=Desenvolvimento+de+Sistemas;Automa%C3%A7%C3%A3o+de+Processos;Integra%C3%A7%C3%A3o+de+Plataformas" alt="Desenvolvimento de sistemas, automação e integrações" />
-  <p><a href="mailto:juliaalves.sistemas@gmail.com"><img src="https://img.shields.io/badge/E--mail-171717?style=for-the-badge&logo=gmail&logoColor=E4C9A9" alt="E-mail" /></a> <a href="https://github.com/juliaalves-dev"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=E4C9A9" alt="GitHub" /></a></p>
-  <p><b>Disponível para oportunidades em tecnologia</b> · Brasil</p>
+
+  <img src="https://juliaalves-dev.github.io/assets/images/logo.png" width="320" alt="Júlia Alves — Software Development" />
+
+  <h3>Desenvolvimento de Software · Automação · Integrações</h3>
+
+  <p>
+    <a href="https://juliaalves-dev.github.io/">
+      <img src="https://img.shields.io/badge/PORTFÓLIO-B08B60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio profissional" />
+    </a>
+    <a href="mailto:juliaalves.sistemas@gmail.com">
+      <img src="https://img.shields.io/badge/CONTATO-171717?style=for-the-badge&logo=gmail&logoColor=E4C9A9" alt="Contato profissional" />
+    </a>
+  </p>
+
+  <p>
+    <b>Disponível para oportunidades em tecnologia</b> · Brasil
+  </p>
+
 </div>
+
+---
 
 ## Sobre mim
 
-Desenvolvo soluções digitais para gestão empresarial, com foco em automação, integração de plataformas e organização de dados. Minha formação em Direito e minha trajetória em tecnologia contribuem para a compreensão de requisitos, processos de negócio e segurança da informação.
+Desenvolvo soluções digitais com foco em sistemas de gestão, automação de processos, integração de plataformas e organização de dados.
+
+Minha formação acadêmica em Direito, associada ao desenvolvimento de software, contribui para a compreensão de regras de negócio, levantamento de requisitos, controle de acesso e segurança da informação.
+
+Atualmente, dedico-me ao desenvolvimento de aplicações web e ao aprofundamento dos meus conhecimentos em engenharia de software.
 
 ## Projeto em destaque
 
-### PGMS · Pimenta Global Management System
+### Atlas Management System — AMS
 
-![Status](https://img.shields.io/badge/Em%20desenvolvimento-B08B60?style=flat-square) ![Acesso](https://img.shields.io/badge/Projeto%20empresarial%20privado-171717?style=flat-square)
+![Status](https://img.shields.io/badge/Em_desenvolvimento-B08B60?style=flat-square)
+![Categoria](https://img.shields.io/badge/Sistema_de_gestão-171717?style=flat-square)
+![Acesso](https://img.shields.io/badge/Projeto_privado-171717?style=flat-square)
 
-Plataforma de gestão para centralizar clientes, processos e documentos de uma assessoria internacional. O projeto busca reduzir a fragmentação das informações e integrar a operação ao Google Drive.
+Sistema de gestão empresarial desenvolvido para centralizar informações, clientes, processos e documentos em uma plataforma integrada, com foco em organização operacional, segurança e automação.
 
-<img src="./assets/pgms-arquitetura.svg" width="100%" alt="Arquitetura conceitual: interface Next.js, Supabase, PostgreSQL com RLS e integração documental com Google Drive" />
+<div align="center">
+  <a href="https://juliaalves-dev.github.io/projetos/ams.html">
+    <img src="https://juliaalves-dev.github.io/assets/images/ams/dashboard.webp" width="100%" alt="Interface demonstrativa do Atlas Management System" />
+  </a>
+</div>
 
-**Frentes de desenvolvimento:** modelagem relacional, autenticação, políticas de acesso (RLS), gestão documental, validação de dados e automação operacional.
+### Principais frentes de desenvolvimento
 
-<details>
-<summary><b>Escopo e apresentação técnica</b></summary>
+- Desenvolvimento de interfaces web responsivas.
+- Modelagem de bancos de dados relacionais.
+- Autenticação e controle de acesso.
+- Políticas de segurança com Row Level Security (RLS).
+- Gestão de clientes, processos, etapas e documentos.
+- Integração com Google Drive.
+- Automação de rotinas operacionais.
+- Organização de requisitos e documentação técnica.
 
-- Gestão de clientes, processos, etapas e prazos.
-- Centralização documental e integração com Google Drive.
-- Controle de acesso e regras de negócio.
-- Documentação técnica e demonstrações anonimizadas previstas para o portfólio.
+**Stack tecnológica**
 
-O sistema é privado. Dados de clientes, credenciais e código proprietário não são publicados neste perfil.
+<img src="https://skillicons.dev/icons?i=nextjs,supabase,postgres,js,html,css&theme=dark" alt="Next.js, Supabase, PostgreSQL, JavaScript, HTML e CSS" />
 
-</details>
+<br />
+
+<a href="https://juliaalves-dev.github.io/projetos/ams.html">
+  <img src="https://img.shields.io/badge/EXPLORAR_ESTUDO_DE_CASO-B08B60?style=for-the-badge&logoColor=white" alt="Explorar estudo de caso" />
+</a>
+
+> Projeto apresentado com identidade fictícia, dados demonstrativos e interfaces ilustrativas para preservar a confidencialidade da operação original. O código-fonte do sistema corporativo não está disponível publicamente.
+
+---
+
+## Competências técnicas
+
+| Área | Competências |
+| :--- | :--- |
+| Desenvolvimento web | Interfaces, responsividade e aplicações web |
+| Banco de dados | Modelagem relacional, SQL e validação de dados |
+| Segurança | Autenticação, autorização e políticas de acesso |
+| Automação | Automatização de processos e rotinas operacionais |
+| Integrações | Comunicação entre plataformas e gestão documental |
+| Engenharia de software | Requisitos, regras de negócio e documentação |
+| Versionamento | Git e GitHub |
 
 ## Tecnologias e ferramentas
 
-**Desenvolvimento e dados**
+### Desenvolvimento web
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nextjs,supabase,postgres&theme=dark" alt="HTML, CSS, JavaScript, Next.js, Supabase e PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nextjs&theme=dark" alt="HTML5, CSS3, JavaScript e Next.js" />
 
-**Versionamento e ambiente**
+### Banco de dados e infraestrutura
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub e VS Code" />
+<img src="https://skillicons.dev/icons?i=supabase,postgres&theme=dark" alt="Supabase e PostgreSQL" />
 
-**Em aprofundamento**
+### Versionamento e ambiente de desenvolvimento
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,apple&theme=dark" alt="Git, GitHub, Visual Studio Code e macOS" />
+
+### Automação e integrações
+
+Google Apps Script · Google Drive · SQL
+
+### Tecnologias em aprofundamento
 
 <img src="https://skillicons.dev/icons?i=ts,react,nodejs,py&theme=dark" alt="TypeScript, React, Node.js e Python" />
 
-Automação e integrações: Google Apps Script · Google Drive · SQL.
+---
 
 ## Formação acadêmica
 
-**Análise e Desenvolvimento de Sistemas** · Descomplica Faculdade Digital — início previsto em 2027.
+**Análise e Desenvolvimento de Sistemas**  
+Descomplica Faculdade Digital  
+Início previsto em 2027.
 
-**Direito** · Universidade Paulista (UNIP) — em andamento.
+**Direito**  
+Universidade Paulista — UNIP  
+Graduação em andamento.
+
+## Interesses profissionais
+
+Desenvolvimento de software · Engenharia de software · Bancos de dados · Automação de processos · Integração de sistemas · LegalTech.
 
 ---
 
 <div align="center">
-  <b>Vamos conversar?</b>
-  <p>Desenvolvimento de software · Automação · Integrações · LegalTech</p>
-  <a href="mailto:juliaalves.sistemas@gmail.com">juliaalves.sistemas@gmail.com</a>
+
+  <img src="https://juliaalves-dev.github.io/assets/images/monograma.png" width="75" alt="Monograma JA" />
+
+  <h3>JÚLIA ALVES</h3>
+
+  <p>SOFTWARE DEVELOPMENT</p>
+
+  <p>
+    <a href="https://juliaalves-dev.github.io/">Portfólio profissional</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:juliaalves.sistemas@gmail.com">E-mail profissional</a>
+  </p>
+
+  <sub>Disponível para oportunidades profissionais em tecnologia.</sub>
+
 </div>
